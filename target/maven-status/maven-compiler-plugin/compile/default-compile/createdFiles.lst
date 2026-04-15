@@ -1,0 +1,5 @@
+flipkart\PageObjects\HomePage.class
+flipkart\PageObjects\CartPage.class
+flipkart\PageObjects\ProductListingPage.class
+flipkart\AbstractComponents\AbstractComponents.class
+flipkart\PageObjects\ProductDetailsPage.class

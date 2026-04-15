@@ -1,0 +1,9 @@
+<suite name="Flipkart Suite" parallel="tests" thread-count="2">
+
+    <test name="Test1">
+        <classes>
+            <class name="flipkart.tests.EndToEndTest"/>
+        </classes>
+    </test>
+
+</suite>
